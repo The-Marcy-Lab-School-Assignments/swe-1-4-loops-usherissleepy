@@ -1,9 +1,8 @@
 const brokenLoop = (start, end) => {
-  let result = '';
-  for (let i = start; i < end; i += 2) {
-    result += i;
+
+  for (let i = start; i <= end; i++) {
+    console.log(`"${i}"`)
   }
-  return result;
 };
 
 const brokenNested = () => {
